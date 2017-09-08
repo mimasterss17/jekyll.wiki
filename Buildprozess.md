@@ -1,6 +1,6 @@
 ### Standard-Einstellungen:
-url: ""
-baseurl: ""
+* ``url: ""``
+* ``baseurl: ""``
 
 ### Build-Befehl
-$ bundle exec jekyll build
+``$ bundle exec jekyll build``
